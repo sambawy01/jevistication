@@ -1468,6 +1468,11 @@ their acceptance criteria are met; entries here record increments toward them.
   binding constraints (kept as history): the on-device promises and §4a online-helper rules in
   `PRODUCT.md`, `STACK.md`, `OCR-ARABIC-PLAN.md`, `HANDOFF-D1-IPHONE.md`. The never-list's safety
   rules are not dropped unless the owner says so.
+- **2026-12-07 — Engineering skill set 1 logged: 3D modelling without Blender.** Thirteen open-source
+  projects the owner sent (headless modelling, parametric CAD, mesh booleans and cleanup, rigging,
+  rendering, glTF validation, MCP drivers for Blender and FreeCAD, media-generation skills), each checked
+  on GitHub and logged in [`AGENT-PLAN.md`](AGENT-PLAN.md) §4.1 with licence, age and the skill it gives.
+  Flags recorded: four of the Rust tools are days old from one author; Forma and OpenSCAD are GPL.
 
 ## Where the build stands
 
