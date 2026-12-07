@@ -1460,6 +1460,14 @@ their acceptance criteria are met; entries here record increments toward them.
 - **2026-11-24 — Owner decision: results stay in iPhone backups.** The ledger and the item index are
   included in the user's iCloud or computer backup, so a restored or new phone keeps past results without a
   rescan; the models stay out of backups and re-download once after a restore (`STACK.md` §12).
+- **2026-12-07 — Owner decision: Loupe becomes a specialised expert agent; on-device is dropped.**
+  "Forget about the sovereignty and on-device everything. We're gonna change the whole approach." Loupe
+  is to be an AI agent with domain skill sets for professionals — engineers first, then doctors, lawyers
+  and others. Cloud models and hosted tools are now allowed. The plan lives in
+  [`AGENT-PLAN.md`](AGENT-PLAN.md); skill sets are logged there as the owner sends them. Superseded as
+  binding constraints (kept as history): the on-device promises and §4a online-helper rules in
+  `PRODUCT.md`, `STACK.md`, `OCR-ARABIC-PLAN.md`, `HANDOFF-D1-IPHONE.md`. The never-list's safety
+  rules are not dropped unless the owner says so.
 
 ## Where the build stands
 
