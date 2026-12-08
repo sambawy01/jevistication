@@ -1473,6 +1473,10 @@ their acceptance criteria are met; entries here record increments toward them.
   rendering, glTF validation, MCP drivers for Blender and FreeCAD, media-generation skills), each checked
   on GitHub and logged in [`AGENT-PLAN.md`](AGENT-PLAN.md) §4.1 with licence, age and the skill it gives.
   Flags recorded: four of the Rust tools are days old from one author; Forma and OpenSCAD are GPL.
+- **2026-12-08 — Session hand-off written: [`HANDOFF-SESSION-2026-12.md`](HANDOFF-SESSION-2026-12.md).**
+  The owner continues from a different account; the hand-off covers the current direction, standing
+  rules, the state of `agent-tier`, which documents are current or superseded, the model-test summary,
+  the owner's decisions, and how to pick up.
 
 ## Where the build stands
 
